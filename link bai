@@ -1,0 +1,7 @@
+link bài:
+https://www.figma.com/design/OLFeGQrfRlTqvDMDHdyl9W/IT103-BTVN---File-mau-S04-S08--Copy-?node-id=26-4193&t=Z2XAqhPWgKqeVhCg-1
+
+ AI viết sai ở thẻ 2: thu 40.000 đ 
+sửa thành: thu 200.000 
+ một câu vào prompt để AI không nhập sai nữa là:
+quy tắc mới: nếu bệnh nhân có BHYT thì ghi “thu 40.000đ”, không có BHYT thì ghi “thu 200.000đ”. 
